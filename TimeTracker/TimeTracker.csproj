@@ -1,21 +1,21 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net9.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
     <UseWindowsForms>true</UseWindowsForms>
     <Authors>Niels Stockfleth</Authors>
     <Company>NylsSoft</Company>
     <Product>Myna Time Tracker</Product>
-    <Copyright>2025 Niels Stockfleth</Copyright>
+    <Copyright>2026 Niels Stockfleth</Copyright>
     <ApplicationIcon>logo.ico</ApplicationIcon>
-    <Version>9.0.1</Version>
+    <Version>10.0.0</Version>
     <AssemblyName>MynaTimeTracker</AssemblyName>
-    <AssemblyVersion>9.0.1</AssemblyVersion>
+    <AssemblyVersion>10.0.0</AssemblyVersion>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="System.Data.SQLite" Version="1.0.118" />
+    <PackageReference Include="System.Data.SQLite" Version="2.0.5" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Images\16x16\arrow-left-2.png" />
